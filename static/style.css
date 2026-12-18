@@ -1,0 +1,29 @@
+body {
+  background: linear-gradient(160deg, #eef3f8 0%, #e8f4ef 50%, #f7f5f0 100%);
+  min-height: 100vh;
+  color: #1a2330;
+}
+
+.card {
+  border-radius: 12px;
+}
+
+.result-box {
+  background: #0f1720;
+  color: #e7eef5;
+  border-radius: 8px;
+  padding: 1rem;
+  font-size: 0.85rem;
+  white-space: pre-wrap;
+  word-break: break-word;
+}
+
+.btn-primary {
+  background: #1f8a70;
+  border-color: #1f8a70;
+}
+
+.btn-primary:hover {
+  background: #177a62;
+  border-color: #177a62;
+}
